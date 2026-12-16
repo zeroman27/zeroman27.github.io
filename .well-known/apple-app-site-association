@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["UGVM5Y6DU8.com.garber.chrysalis.player"],
+        "components": [
+          { "/": "/sanagi/play/*", "comment": "Sanagi: game page from the Games tab" }
+        ]
+      }
+    ]
+  }
+}
