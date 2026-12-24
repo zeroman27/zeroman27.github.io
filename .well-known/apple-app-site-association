@@ -4,7 +4,8 @@
       {
         "appIDs": ["UGVM5Y6DU8.com.garber.chrysalis.player"],
         "components": [
-          { "/": "/sanagi/play/*", "comment": "Sanagi: game page from the Games tab" }
+          { "/": "/sanagi/play/*", "comment": "Sanagi: game page from the Games tab" },
+          { "/": "/sanagi/get/*", "comment": "Sanagi: open a game page from a link" }
         ]
       }
     ]
